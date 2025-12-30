@@ -1,0 +1,48 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+*.egg
+*.manifest
+*.spec
+
+# Virtual environments
+env/
+venv/
+.env
+.venv
+
+# IDE / editor
+.vscode/
+.idea/
+
+# OS cruft
+.DS_Store
+Thumbs.db
+
+# Jupyter/IPython
+.ipynb_checkpoints
+
+# Matplotlib cache
+.cache/
+
+# Logs
+*.log
+
+# Test/coverage
+.pytest_cache/
+.coverage
+coverage.xml
+
+# Local outputs
+bigfive_output/
+answers.json
+answers_raw.json
+questions_en.json
+results_text.json
