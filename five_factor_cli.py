@@ -125,9 +125,9 @@ def prompt_answer(question: dict, store_raw: bool) -> int:
 
 def cmd_take(args):
     items = get_questions(language=args.lang)
-    print("Answer each statement with a number 1-5 using the scale below:")
+    print("\nAnswer each statement with a number 1-5 using the scale below:")
     print(" 1 Very Inaccurate | 2 Moderately Inaccurate | 3 Neither | 4 Moderately Accurate | 5 Very Accurate")
-    print("(Direction for minus-keyed items is handled automatically.)")
+    print("(Direction for minus-keyed items is handled automatically.)\n\n")
     answers = []
     for q in items:
         score = prompt_answer(q, store_raw=args.raw)
